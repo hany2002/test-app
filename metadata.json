@@ -1,0 +1,6 @@
+{
+  "name": "환율변환기",
+  "description": "실시간 환율 정보를 조회하고 직관적인 UI를 통해 국가별 통화를 빠르고 정확하게 변환해주는 프리미엄 환율 계산기입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
